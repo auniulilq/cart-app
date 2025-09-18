@@ -1,0 +1,15 @@
+:root{
+  --bg:#0f1720;
+  --card:#0b1220;
+  --accent:#60a5fa;
+  --muted:#9ca3af;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, Roboto, sans-serif;
+  background: linear-gradient(180deg,#071024 0%, #0f1720 100%);
+  color:var(--white);
+  min-height:100vh;
+}
